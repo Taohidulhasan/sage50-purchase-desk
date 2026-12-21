@@ -1,4 +1,4 @@
-# Purchase Desk
+# Purchase Desk: purchasing server on top of Sage 50
 
 A purchasing dashboard for a food import and wholesale business. It reads stock, sales and supplier data from a
 nightly copy of **Sage 50 Accounts**, works out what needs ordering and when, and takes the buyer from
